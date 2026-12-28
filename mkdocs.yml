@@ -1,0 +1,10 @@
+site_name: Test docs
+site_description: 'A docs test'
+site_author: ''
+docs_dir: docs/
+repo_name: 'Outwitt/testdocs'
+repo_url: 'https://github.com/Outwitt/testdocs'
+nav:
+    - Home: index.md
+theme:
+  name: 'material'
