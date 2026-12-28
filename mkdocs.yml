@@ -6,3 +6,5 @@ repo_name: 'Outwitt/testdocs'
 repo_url: 'https://github.com/Outwitt/testdocs'
 theme:
   name: 'material'
+  logo: assets/Calsonora.png
+  favicon: assets/Calsonora.png
