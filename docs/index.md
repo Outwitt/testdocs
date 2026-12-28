@@ -1,4 +1,4 @@
-## Sample
+## Samples
 
 One more, finally. Or not? :)
 
